@@ -1,0 +1,263 @@
+
+/* Загальні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* ПЕРША СЕКЦІЯ */
+.section-main {
+    background-color: #536b32;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px;
+    color: white;
+}
+
+.section-main-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.section-main-title {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.section-main-subtitle {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #eeeeee;
+}
+
+.section-main-button {
+    background-color: #a4c58a;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 9px 25px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.section-main-button:hover {
+    background-color: #8eaf74;
+}
+
+/* ДРУГА СЕКЦІЯ */
+.second-section {
+    background-color: #f1f1f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 45px 8%;
+}
+
+.second-section-img {
+    width: 42%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.second-section-info {
+    width: 45%;
+}
+
+.section-subtitle {
+    color: #73934f;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.section-title {
+    color: #526b3b;
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.second-section-text {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.second-section-name {
+    font-size: 12px;
+    color: #555;
+}
+
+.second-section-name2 {
+    color: #55733b;
+    font-weight: bold;
+}
+
+/* ТРЕТЯ СЕКЦІЯ */
+.third-section {
+    background-color: #ffffff;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.third-section .section-subtitle {
+    margin-bottom: 12px;
+}
+
+.third-section .section-title {
+    margin-bottom: 30px;
+}
+
+.third-section-books {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.third-section-book {
+    width: 140px;
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+}
+
+.book-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.book-title {
+    font-size: 14px;
+    color: #526b3b;
+    margin-bottom: 8px;
+}
+
+.book-author {
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.book-price {
+    font-size: 13px;
+    font-weight: bold;
+    color: #70934e;
+}
+
+/* ФУТЕР */
+.footer {
+    background-color: #315653;
+    min-height: 250px;
+    padding: 35px 15px;
+    text-align: center;
+    color: white;
+}
+
+.footer h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.footer input,
+.footer textarea {
+    display: block;
+    width: 220px;
+    margin: 10px auto;
+    padding: 9px;
+    border: 1px solid #b4c5bd;
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+.footer input::placeholder,
+.footer textarea::placeholder {
+    color: #dddddd;
+}
+
+.footer button {
+    background-color: #8eaf74;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 8px 25px;
+    cursor: pointer;
+}
+
+/* АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ */
+@media (max-width: 600px) {
+
+    .section-main {
+        min-height: 250px;
+    }
+
+    .section-main-title {
+        font-size: 24px;
+    }
+
+    .section-main-subtitle {
+        font-size: 13px;
+    }
+
+    .second-section {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .second-section-img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .second-section-info {
+        width: 100%;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .third-section {
+        padding: 35px 15px;
+    }
+
+    .third-section-books {
+        gap: 15px;
+    }
+
+    .third-section-book {
+        width: 42%;
+    }
+
+    .book-img {
+        height: 140px;
+    }
+}
